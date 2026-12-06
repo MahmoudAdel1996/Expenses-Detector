@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mahmoudadel1996.github.io/Masroofy/sitemap.xml
