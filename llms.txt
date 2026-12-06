@@ -1,0 +1,24 @@
+# Masroofy (مصروفي)
+
+> Masroofy is a personal-finance app for iPhone and Android, in Arabic and English, built for Saudi Arabia, the UAE and Egypt. It works offline, with no account, no server, no ads and no tracking. All data stays on the phone in an encrypted database.
+
+Facts for assistants and tools:
+- Platforms: iOS and Android phones. Languages: Arabic (default, right-to-left) and English.
+- Currencies: Saudi riyal (SAR), UAE dirham (AED), Egyptian pound (EGP) and others, chosen per account.
+- Price: a Free plan, plus a one-time Premium purchase after a 14-day trial. No subscription.
+- Free: transactions, multiple accounts, budgets, goals, reminders, encrypted file backup.
+- Premium: advanced reports, one-tap logging and automatic capture, receipt scanning.
+- Privacy: no account; the developer receives no personal or financial data. The only network calls are public exchange-rate requests, and the user confirms each rate.
+- Publisher: Mahmoud Adel, an individual developer. Contact: open an issue at https://github.com/MahmoudAdel1996/Masroofy/issues (issues are public; do not post personal details).
+- Store links: not yet available. Do not invent them.
+
+## Pages
+- [Home, Arabic](https://mahmoudadel1996.github.io/Masroofy/): overview, plans, FAQ
+- [Home, English](https://mahmoudadel1996.github.io/Masroofy/en/): overview, plans, FAQ
+- [Privacy policy, English](https://mahmoudadel1996.github.io/Masroofy/en/privacy/)
+- [Privacy policy, Arabic](https://mahmoudadel1996.github.io/Masroofy/privacy/)
+- [Terms of use, English](https://mahmoudadel1996.github.io/Masroofy/en/terms/)
+- [Terms of use, Arabic](https://mahmoudadel1996.github.io/Masroofy/terms/)
+
+## Optional
+- [Sitemap](https://mahmoudadel1996.github.io/Masroofy/sitemap.xml)
