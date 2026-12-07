@@ -2,12 +2,12 @@
 
 Personal finance on your phone for Saudi Arabia, the UAE and Egypt. Offline, in Arabic and English, with no account, no ads and no tracking. Your data stays on your phone.
 
-This repository holds the public landing page: <https://mahmoudadel1996.github.io/Masroofy/>
+This repository holds the public landing page: <https://mahmoudadel1996.github.io/Expenses-Detector/>
 
-- English: <https://mahmoudadel1996.github.io/Masroofy/en/>
-- Privacy policy: <https://mahmoudadel1996.github.io/Masroofy/en/privacy/>
-- Terms of use: <https://mahmoudadel1996.github.io/Masroofy/en/terms/>
-- Plain-text summary for AI tools and agents: <https://mahmoudadel1996.github.io/Masroofy/llms.txt>
+- English: <https://mahmoudadel1996.github.io/Expenses-Detector/en/>
+- Privacy policy: <https://mahmoudadel1996.github.io/Expenses-Detector/en/privacy/>
+- Terms of use: <https://mahmoudadel1996.github.io/Expenses-Detector/en/terms/>
+- Plain-text summary for AI tools and agents: <https://mahmoudadel1996.github.io/Expenses-Detector/llms.txt>
 
 ## Quick facts
 

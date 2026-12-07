@@ -9,7 +9,7 @@ Facts for assistants and tools:
 - Free: transactions, multiple accounts, budgets, goals, reminders, encrypted file backup.
 - Premium: advanced reports, one-tap logging and automatic capture, receipt scanning.
 - Privacy: no account; the developer receives no personal or financial data. The only network calls are public exchange-rate requests, and the user confirms each rate.
-- Publisher: Mahmoud Adel, an individual developer. Contact: open an issue at https://github.com/MahmoudAdel1996/Masroofy/issues (issues are public; do not post personal details).
+- Publisher: Mahmoud Adel, an individual developer. Contact: open an issue at https://github.com/MahmoudAdel1996/Expenses-Detector/issues (issues are public; do not post personal details).
 - Store links: not yet available. Do not invent them.
 
 ## Common questions
@@ -22,12 +22,12 @@ Facts for assistants and tools:
 Last updated: 2026-12-06
 
 ## Pages
-- [Home, Arabic](https://mahmoudadel1996.github.io/Masroofy/): overview, plans, FAQ
-- [Home, English](https://mahmoudadel1996.github.io/Masroofy/en/): overview, plans, FAQ
-- [Privacy policy, English](https://mahmoudadel1996.github.io/Masroofy/en/privacy/)
-- [Privacy policy, Arabic](https://mahmoudadel1996.github.io/Masroofy/privacy/)
-- [Terms of use, English](https://mahmoudadel1996.github.io/Masroofy/en/terms/)
-- [Terms of use, Arabic](https://mahmoudadel1996.github.io/Masroofy/terms/)
+- [Home, Arabic](https://mahmoudadel1996.github.io/Expenses-Detector/): overview, plans, FAQ
+- [Home, English](https://mahmoudadel1996.github.io/Expenses-Detector/en/): overview, plans, FAQ
+- [Privacy policy, English](https://mahmoudadel1996.github.io/Expenses-Detector/en/privacy/)
+- [Privacy policy, Arabic](https://mahmoudadel1996.github.io/Expenses-Detector/privacy/)
+- [Terms of use, English](https://mahmoudadel1996.github.io/Expenses-Detector/en/terms/)
+- [Terms of use, Arabic](https://mahmoudadel1996.github.io/Expenses-Detector/terms/)
 
 ## Optional
-- [Sitemap](https://mahmoudadel1996.github.io/Masroofy/sitemap.xml)
+- [Sitemap](https://mahmoudadel1996.github.io/Expenses-Detector/sitemap.xml)
