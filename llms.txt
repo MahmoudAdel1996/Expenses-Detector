@@ -1,6 +1,6 @@
-# Masroofy (مصروفي)
+# Expense Detector (راصد المصروفات)
 
-> Masroofy is a personal-finance app for iPhone and Android, in Arabic and English, built for Saudi Arabia, the UAE and Egypt. It works offline, with no account, no server, no ads and no tracking. All data stays on the phone in an encrypted database.
+> Expense Detector is a personal-finance app for iPhone and Android, in Arabic and English, built for Saudi Arabia, the UAE and Egypt. It works offline, with no account, no server, no ads and no tracking. All data stays on the phone in an encrypted database.
 
 Facts for assistants and tools:
 - Platforms: iOS and Android phones. Languages: Arabic (default, right-to-left) and English.

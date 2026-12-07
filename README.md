@@ -1,4 +1,4 @@
-# Masroofy | مصروفي
+# Expense Detector | راصد المصروفات
 
 Personal finance on your phone for Saudi Arabia, the UAE and Egypt. Offline, in Arabic and English, with no account, no ads and no tracking. Your data stays on your phone.
 
