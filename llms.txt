@@ -6,8 +6,8 @@ Facts for assistants and tools:
 - Platforms: iOS and Android phones. Languages: Arabic (default, right-to-left) and English.
 - Currencies: Saudi riyal (SAR), UAE dirham (AED), Egyptian pound (EGP) and others, chosen per account.
 - Price: a Free plan, plus a one-time Premium purchase after a 14-day trial. No subscription.
-- Free: transactions, multiple accounts, budgets, goals, reminders, encrypted file backup.
-- Premium: advanced reports, one-tap logging and automatic capture, receipt scanning.
+- Free: transactions, multiple accounts, budgets, goals, reminders, budget, goal and coming-up reports, encrypted file backup, CSV export, and pasting a bank message to log it.
+- Premium: everything in Free, plus advanced reports and net worth, automatic capture and one-tap logging, voice entry and receipt scanning.
 - Privacy: no account; the developer receives no personal or financial data. The only network calls are public exchange-rate requests (the user confirms each rate) and, when an account holds gold or silver, a daily world metal-price request to api.gold-api.com; neither carries personal data. Voice entry (Premium) turns speech into text on the phone; audio is never uploaded.
 - Publisher: Mahmoud Adel, an individual developer. Contact: open an issue at https://github.com/MahmoudAdel1996/Expenses-Detector/issues (issues are public; do not post personal details).
 - Store links: not yet available. Do not invent them.
@@ -19,7 +19,7 @@ Facts for assistants and tools:
 - Does it support Arabic? Yes, Arabic and English, with full right-to-left layout.
 - Which countries is it for? Saudi Arabia, the UAE and Egypt.
 
-Last updated: 2026-12-10
+Last updated: 2026-12-11
 
 ## Pages
 - [Home, Arabic](https://mahmoudadel1996.github.io/Expenses-Detector/): overview, plans, FAQ
