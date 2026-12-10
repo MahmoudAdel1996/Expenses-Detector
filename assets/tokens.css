@@ -6,12 +6,12 @@
   --focus-ring-width: 3px;
   --focus-ring-offset: 2px;
   --touch-target: 44px;
-  --color-background: #F1F5F9;
+  --color-background: #F5F6FA;
   --color-surface: #FFFFFF;
-  --color-surface-raised: #E8EEF6;
+  --color-surface-raised: #E7EBF8;
   --color-text: #0F172A;
   --color-text-muted: #475569;
-  --color-brand-text: #1D4ED8;
+  --color-brand-text: #2E4BB8;
   --color-border: #CBD5E1;
   --color-border-strong: #475569;
   --color-income: #047857;
@@ -19,9 +19,13 @@
   --color-error: #BE123C;
   --color-warning: #92400E;
   --color-success: #047857;
-  --color-focus: #2563EB;
+  --color-focus: #2E4BB8;
   --color-disabled-text: #475569;
   --color-disabled-surface: #E2E8F0;
+  --color-brand-fill: #2E4BB8;
+  --color-hero: #14234A;
+  --color-hero-label: #AFC0F8;
+  --color-on-brand-fill: #FFFFFF;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -42,5 +46,9 @@
     --color-focus: #60A5FA;
     --color-disabled-text: #94A3B8;
     --color-disabled-surface: #1E293B;
+    --color-brand-fill: #2563EB;
+    --color-hero: #0F172A;
+    --color-hero-label: #60A5FA;
+    --color-on-brand-fill: #FFFFFF;
   }
 }

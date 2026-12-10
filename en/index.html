@@ -16,6 +16,7 @@
   <meta property="og:image" content="https://mahmoudadel1996.github.io/Expenses-Detector/assets/icon.svg">
   <meta name="twitter:card" content="summary">
   <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/fonts/Inter-Variable.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="../assets/tokens.css">
   <link rel="stylesheet" href="../assets/site.css">
   <script type="application/ld+json">
@@ -148,53 +149,182 @@
         <img src="../assets/icon.svg" width="36" height="36" alt="Expense Detector icon" aria-hidden="true">
         Expense Detector
       </a>
-      <a href="../" hreflang="ar" lang="ar">العربية</a>
+      <div class="nav-links">
+        <a class="nav-anchor" href="#features">Features</a>
+        <a class="nav-anchor" href="#plans">Plans</a>
+        <a class="nav-anchor" href="#privacy">Privacy</a>
+        <a class="nav-anchor" href="#faq">FAQ</a>
+        <a class="nav-lang" href="../" hreflang="ar" lang="ar">العربية</a>
+      </div>
     </nav>
   </header>
-  <main class="container">
+  <main>
     <section class="hero" aria-labelledby="title">
-      <div>
-        <h1 id="title">Expense Detector</h1>
-        <p>Track your money on your phone, even offline.</p>
-        <p class="definition">Expense Detector is a personal-finance app for iPhone and Android, made for Saudi Arabia, the UAE and Egypt. It works offline with no account, and all your data stays encrypted on your phone.</p>
-        <div class="store-links">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#phone"></use></svg>For iPhone and Android</span>
+          <h1 id="title">Expense Detector</h1>
+          <p class="lead">Track your money on your phone, even offline.</p>
+          <p class="definition">Expense Detector is a personal-finance app for iPhone and Android, made for Saudi Arabia, the UAE and Egypt. It works offline with no account, and all your data stays encrypted on your phone.</p>
+          <div class="store-links">
           <!-- owner: set real links -->
-          <a class="button primary" href="https://apps.apple.com/">Download on the App Store</a>
+          <a class="button primary" href="https://apps.apple.com/"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#download"></use></svg><span><small>Download on the</small>App Store</span></a>
           <!-- owner: set real links -->
-          <a class="button" href="https://play.google.com/store/apps/">Get it on Google Play</a>
+          <a class="button ghost" href="https://play.google.com/store/apps/"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#download"></use></svg><span><small>Get it on</small>Google Play</span></a>
+        </div>
+          <ul class="trust"><li><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#check"></use></svg>No account</li><li><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#check"></use></svg>No ads or tracking</li><li><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#check"></use></svg>Arabic and English</li></ul>
+        </div>
+        <div class="hero-phones">
+          <figure class="phone back"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/screens/accounts-en-dark.webp"><img src="../assets/screens/accounts-en-light.webp" width="600" height="1299" alt="Accounts screen: a bank account, cash and a travel card in different currencies with an estimated total" loading="lazy" decoding="async"></picture></figure>
+          <figure class="phone front"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/screens/home-en-dark.webp"><img src="../assets/screens/home-en-light.webp" width="600" height="1299" alt="Expense Detector home screen: account balance, this month’s income and spending, and recent activity" fetchpriority="high"></picture></figure>
+          <span class="chip c1" aria-hidden="true"><span class="tile"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#offline"></use></svg></span>Works offline</span>
+          <span class="chip c2" aria-hidden="true"><span class="tile green"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#lock"></use></svg></span>Encrypted on your phone</span>
+          <span class="chip c3" aria-hidden="true"><span class="tile amber"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#swap"></use></svg></span>SAR · AED · EGP</span>
         </div>
       </div>
     </section>
-    <section aria-labelledby="features">
-      <h2 id="features">Manage your day-to-day finances</h2>
-      <div class="features">
-          <article class="card"><h3>Accounts in multiple currencies</h3><p>Track cash, bank accounts and cards, and transfer between them. Review the exchange rate before you save.</p></article>
-          <article class="card"><h3>Budgets and goals</h3><p>Record income and expenses, and keep track of your budgets and savings goals in one place.</p></article>
-          <article class="card"><h3>Due-date reminders</h3><p>Set reminders on your phone for recurring transactions, commitments and installments.</p></article>
+
+    <div class="container">
+      <ul class="highlights"><li class="highlight"><span class="tile"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#offline"></use></svg></span><div><strong>Offline first</strong><span>Log and review anywhere</span></div></li><li class="highlight"><span class="tile green"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#lock"></use></svg></span><div><strong>Fully private</strong><span>No account, no server</span></div></li><li class="highlight"><span class="tile amber"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#globe"></use></svg></span><div><strong>Arabic first</strong><span>Full right-to-left layout</span></div></li><li class="highlight"><span class="tile rose"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#sparkle"></use></svg></span><div><strong>14-day trial</strong><span>Then a one-time purchase</span></div></li></ul>
+    </div>
+
+    <section class="container" aria-labelledby="features">
+      <div class="section-head center">
+        <span class="kicker">Take the tour</span>
+        <h2 id="features">Manage your day-to-day finances</h2>
+        <p>Every screen is built so you can see where your money went at a glance. These are the real screens from the app.</p>
+      </div>
+      <div class="tour">
+        <article class="tour-row reveal">
+          <div class="tour-media "><figure class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/screens/accounts-en-dark.webp"><img src="../assets/screens/accounts-en-light.webp" width="600" height="1299" alt="Accounts screen with a total across all accounts in one currency" loading="lazy" decoding="async"></picture></figure></div>
+          <div class="tour-copy">
+            <span class="tile"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#bank"></use></svg></span>
+            <h3>Accounts in multiple currencies</h3>
+            <p>Track cash, bank accounts and cards, and transfer between them. Review the exchange rate before you save.</p>
+            <ul class="ticks"><li><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#check"></use></svg>Riyals, dirhams, pounds and more</li><li><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#check"></use></svg>One estimated total in your currency</li><li><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#check"></use></svg>Transfers with a clear rate</li></ul>
+          </div>
+        </article>
+        <article class="tour-row reveal">
+          <div class="tour-media green"><figure class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/screens/activity-en-dark.webp"><img src="../assets/screens/activity-en-light.webp" width="600" height="1299" alt="Activity screen: transactions grouped by day with income and spending totals" loading="lazy" decoding="async"></picture></figure></div>
+          <div class="tour-copy">
+            <span class="tile green"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#list"></use></svg></span>
+            <h3>Every transaction in its place</h3>
+            <p>Record income and expenses in seconds, and find any transaction by date, account or category.</p>
+            <ul class="ticks"><li><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#check"></use></svg>Search and quick filters</li><li><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#check"></use></svg>Ready-made, familiar categories</li><li><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#check"></use></svg>Voice and one-tap logging in Premium</li></ul>
+          </div>
+        </article>
+        <article class="tour-row reveal">
+          <div class="tour-media amber"><figure class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/screens/plans-en-dark.webp"><img src="../assets/screens/plans-en-light.webp" width="600" height="1299" alt="Plans screen: budget progress, a savings goal and bills" loading="lazy" decoding="async"></picture></figure></div>
+          <div class="tour-copy">
+            <span class="tile amber"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#target"></use></svg></span>
+            <h3>Budgets, goals and reminders</h3>
+            <p>Keep track of your budgets and savings goals in one place, and set reminders for recurring transactions, commitments and installments.</p>
+            <ul class="ticks"><li><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#check"></use></svg>A budget per category, with alerts before you overspend</li><li><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#check"></use></svg>Savings goals that show your progress</li><li><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#check"></use></svg>Due-date reminders on your phone</li></ul>
+          </div>
+        </article>
+        <article class="tour-row reveal">
+          <div class="tour-media rose"><figure class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/screens/insights-en-dark.webp"><img src="../assets/screens/insights-en-light.webp" width="600" height="1299" alt="Insights screen: net for the month and spending by category" loading="lazy" decoding="async"></picture></figure></div>
+          <div class="tour-copy">
+            <span class="tile rose"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#chart"></use></svg></span>
+            <h3>Reports you get at a glance</h3>
+            <p>See your net for the month and where your spending goes. Premium adds month comparison, filters and export.</p>
+            <ul class="ticks"><li><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#check"></use></svg>Net for the month and spending by category</li><li><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#check"></use></svg>Month comparison and a 12-month trend in Premium</li><li><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#check"></use></svg>CSV and PDF export in Premium</li></ul>
+          </div>
+        </article>
       </div>
     </section>
-    <section class="comparison" aria-labelledby="plans">
-      <h2 id="plans">Compare plans</h2>
-      <p>Try Expense Detector Premium free for 14 days. After the trial, you can make a one-time purchase or keep using the Free plan.</p>
-      <table aria-labelledby="plans">
-        <thead>
-          <tr><th scope="col">Feature</th><th scope="col">Free</th><th scope="col">Expense Detector Premium</th></tr>
-        </thead>
-        <tbody>
-            <tr><th scope="row">Accounts, budgets, goals and reminders</th><td>Included</td><td>Included</td></tr>
-            <tr><th scope="row">Encrypted file backup</th><td>Included</td><td>Included</td></tr>
-            <tr><th scope="row">Advanced reports</th><td>—</td><td>Included</td></tr>
-            <tr><th scope="row">One-tap logging and automatic capture</th><td>—</td><td>Included</td></tr>
-            <tr><th scope="row">Receipt scanning</th><td>—</td><td>Included</td></tr>
-        </tbody>
-      </table>
+
+    <section class="container" aria-labelledby="theme">
+      <div class="duo reveal">
+        <div class="duo-copy">
+          <h2 id="theme">Light or dark, your call</h2>
+          <p>The app follows your phone’s appearance automatically, or pick the one you like in Settings.</p>
+          <div class="duo-toggle" aria-hidden="true"><span><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#sun"></use></svg></span><span><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#moon"></use></svg></span></div>
+        </div>
+        <figure class="phone day"><img src="../assets/screens/home-en-light.webp" width="600" height="1299" alt="Home screen in light mode" loading="lazy" decoding="async"></figure>
+        <figure class="phone night"><img src="../assets/screens/home-en-dark.webp" width="600" height="1299" alt="Home screen in dark mode" loading="lazy" decoding="async"></figure>
+      </div>
     </section>
-    <section id="privacy" class="privacy" aria-labelledby="privacy-heading">
-      <h2 id="privacy-heading">Your data stays on your phone</h2>
-      <p>Expense Detector has no account, no server storing your transactions, and no ads or tracking. You can move your data to another phone with an encrypted backup file.</p>
+
+    <section class="container" aria-labelledby="more">
+      <div class="section-head">
+        <span class="kicker">And more</span>
+        <h2 id="more">Everything you need, nothing you don’t</h2>
+      </div>
+      <div class="bento">
+          <article class="cell feature wide reveal">
+            <span class="tile"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#phone"></use></svg></span>
+            <h3>Automatic capture<span class="badge"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#sparkle"></use></svg>Premium</span></h3>
+            <p>In Premium, the app reads bank messages and payment notifications on your phone and suggests the transaction for you to confirm. The text is sent nowhere.</p>
+            <div class="tags"><span>Bank messages</span><span>Apple Pay</span><span>Shared text</span></div>
+          </article>
+          <article class="cell reveal">
+            <span class="tile rose"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#camera"></use></svg></span>
+            <h3>Receipt scanning<span class="badge"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#sparkle"></use></svg>Premium</span></h3>
+            <p>Snap a receipt; its text is read on your phone and turned into a transaction.</p>
+            
+          </article>
+          <article class="cell reveal">
+            <span class="tile green"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#mic"></use></svg></span>
+            <h3>Voice entry<span class="badge"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#sparkle"></use></svg>Premium</span></h3>
+            <p>Say the transaction in Arabic or English and the app fills in the rest.</p>
+            
+          </article>
+          <article class="cell reveal">
+            <span class="tile amber"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#gem"></use></svg></span>
+            <h3>Gold and silver</h3>
+            <p>Track the gold and silver you own alongside your other accounts.</p>
+            
+          </article>
+          <article class="cell reveal">
+            <span class="tile"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#file"></use></svg></span>
+            <h3>Encrypted backup</h3>
+            <p>Move your data to another phone with a file encrypted by a password you choose.</p>
+            
+          </article>
+      </div>
     </section>
-    <section class="faq" aria-labelledby="faq">
-      <h2 id="faq">Frequently asked questions</h2>
+
+    <section class="container" aria-labelledby="plans">
+      <div class="section-head center">
+        <span class="kicker">Pricing</span>
+        <h2 id="plans">Compare plans</h2>
+        <p>Try Expense Detector Premium free for 14 days. After the trial, you can make a one-time purchase or keep using the Free plan.</p>
+      </div>
+      <div class="plans-grid">
+        <article class="plan reveal">
+          <span class="plan-tag">Free</span>
+          <h3>Free</h3>
+          <p class="muted">Everything you need to manage money day to day.</p>
+          <ul><li><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#check"></use></svg>Accounts, budgets, goals and reminders</li><li><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#check"></use></svg>Encrypted file backup</li><li class="off"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#minus"></use></svg>Advanced reports</li><li class="off"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#minus"></use></svg>One-tap logging and automatic capture</li><li class="off"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#minus"></use></svg>Receipt scanning</li></ul>
+        </article>
+        <article class="plan premium reveal">
+          <span class="plan-tag"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#sparkle"></use></svg>14-day free trial</span>
+          <h3>Expense Detector Premium</h3>
+          <p class="muted">A one-time purchase, never a subscription.</p>
+          <ul><li><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#check"></use></svg>Accounts, budgets, goals and reminders</li><li><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#check"></use></svg>Encrypted file backup</li><li><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#check"></use></svg>Advanced reports</li><li><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#check"></use></svg>One-tap logging and automatic capture</li><li><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#check"></use></svg>Receipt scanning</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="privacy" class="container privacy-wrap" aria-labelledby="privacy-heading">
+      <div class="privacy reveal">
+        <div class="shield"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#shield"></use></svg></div>
+        <div>
+          <h2 id="privacy-heading">Your data stays on your phone</h2>
+          <p>Expense Detector has no account, no server storing your transactions, and no ads or tracking. You can move your data to another phone with an encrypted backup file.</p>
+          <ul class="ticks"><li><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#check"></use></svg>Encrypted database</li><li><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#check"></use></svg>No analytics or tracking</li><li><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#check"></use></svg>No ads</li></ul>
+          <p><a href="privacy/">Read the privacy policy</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container faq" aria-labelledby="faq">
+      <div class="section-head center">
+        <span class="kicker">Questions?</span>
+        <h2 id="faq">Frequently asked questions</h2>
+      </div>
+      <div class="faq-list">
         <details><summary>Is Expense Detector free?</summary><p>Yes. The Free plan includes transactions, accounts, budgets, goals, reminders and file backups.</p></details>
         <details><summary>Do I need internet access?</summary><p>You can log transactions and review your data offline. You need a connection to refresh public exchange rates or make a store purchase.</p></details>
         <details><summary>Which currencies can I use?</summary><p>Expense Detector supports the Saudi riyal, UAE dirham, Egyptian pound and other currencies. You can choose a currency for each account.</p></details>
@@ -205,10 +335,28 @@
         <details><summary>Which countries and languages does it support?</summary><p>It is made for Saudi Arabia, the UAE and Egypt, and works in Arabic and English with full right-to-left layout.</p></details>
         <details><summary>Can Expense Detector read receipts?</summary><p>Yes, in Premium. The text is read on your phone, and the photo is deleted after saving unless you choose to keep it.</p></details>
         <details><summary>Who publishes Expense Detector and how do I contact them?</summary><p>Mahmoud Adel, an individual developer. To get in touch, open an issue on the public GitHub repository.</p></details>
+      </div>
+    </section>
+
+    <section class="container" aria-labelledby="get">
+      <div class="cta reveal">
+        <div>
+          <h2 id="get">Start today, for free</h2>
+          <p>Download Expense Detector and try every Premium feature for 14 days.</p>
+          <div class="store-links">
+          <!-- owner: set real links -->
+          <a class="button primary" href="https://apps.apple.com/"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#download"></use></svg><span><small>Download on the</small>App Store</span></a>
+          <!-- owner: set real links -->
+          <a class="button ghost" href="https://play.google.com/store/apps/"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#download"></use></svg><span><small>Get it on</small>Google Play</span></a>
+        </div>
+        </div>
+        <img src="../assets/icon.svg" width="140" height="140" alt="Expense Detector icon">
+      </div>
     </section>
   </main>
   <footer>
     <nav class="container" aria-label="Site links">
+      <a class="brand" href="./"><img src="../assets/icon.svg" width="28" height="28" alt="Expense Detector icon" aria-hidden="true">Expense Detector</a>
       <a href="privacy/">Privacy</a>
       <a href="terms/">Terms</a>
       <a href="https://github.com/MahmoudAdel1996/Expenses-Detector/issues">Contact</a>

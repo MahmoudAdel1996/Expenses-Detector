@@ -16,6 +16,7 @@
   <meta property="og:image" content="https://mahmoudadel1996.github.io/Expenses-Detector/assets/icon.svg">
   <meta name="twitter:card" content="summary">
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/Cairo-Variable.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="assets/tokens.css">
   <link rel="stylesheet" href="assets/site.css">
   <script type="application/ld+json">
@@ -148,53 +149,182 @@
         <img src="assets/icon.svg" width="36" height="36" alt="أيقونة راصد المصروفات" aria-hidden="true">
         راصد المصروفات
       </a>
-      <a href="en/" hreflang="en" lang="en">English</a>
+      <div class="nav-links">
+        <a class="nav-anchor" href="#features">المميزات</a>
+        <a class="nav-anchor" href="#plans">الخطط</a>
+        <a class="nav-anchor" href="#privacy">الخصوصية</a>
+        <a class="nav-anchor" href="#faq">الأسئلة</a>
+        <a class="nav-lang" href="en/" hreflang="en" lang="en">English</a>
+      </div>
     </nav>
   </header>
-  <main class="container">
+  <main>
     <section class="hero" aria-labelledby="title">
-      <div>
-        <h1 id="title">راصد المصروفات</h1>
-        <p>تابع أموالك على هاتفك، حتى بدون إنترنت.</p>
-        <p class="definition">راصد المصروفات تطبيق إدارة مالية شخصية لهواتف iPhone وAndroid، مصمم للسعودية والإمارات ومصر. يعمل بدون إنترنت وبدون حساب، وتبقى كل بياناتك مشفّرة على هاتفك.</p>
-        <div class="store-links">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#phone"></use></svg>لهواتف iPhone وAndroid</span>
+          <h1 id="title">راصد المصروفات</h1>
+          <p class="lead">تابع أموالك على هاتفك، حتى بدون إنترنت.</p>
+          <p class="definition">راصد المصروفات تطبيق إدارة مالية شخصية لهواتف iPhone وAndroid، مصمم للسعودية والإمارات ومصر. يعمل بدون إنترنت وبدون حساب، وتبقى كل بياناتك مشفّرة على هاتفك.</p>
+          <div class="store-links">
           <!-- owner: set real links -->
-          <a class="button primary" href="https://apps.apple.com/">حمّل من App Store</a>
+          <a class="button primary" href="https://apps.apple.com/"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#download"></use></svg><span><small>حمّل من</small>App Store</span></a>
           <!-- owner: set real links -->
-          <a class="button" href="https://play.google.com/store/apps/">احصل عليه من Google Play</a>
+          <a class="button ghost" href="https://play.google.com/store/apps/"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#download"></use></svg><span><small>احصل عليه من</small>Google Play</span></a>
+        </div>
+          <ul class="trust"><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"></use></svg>بدون حساب</li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"></use></svg>بلا إعلانات أو تتبّع</li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"></use></svg>عربي وEnglish</li></ul>
+        </div>
+        <div class="hero-phones">
+          <figure class="phone back"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/accounts-ar-dark.webp"><img src="assets/screens/accounts-ar-light.webp" width="600" height="1299" alt="شاشة الحسابات: بنك ونقد وبطاقة سفر بعملات مختلفة وإجمالي تقريبي" loading="lazy" decoding="async"></picture></figure>
+          <figure class="phone front"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/home-ar-dark.webp"><img src="assets/screens/home-ar-light.webp" width="600" height="1299" alt="الشاشة الرئيسية في راصد المصروفات: رصيد الحساب ودخل الشهر ومصروفه وآخر الحركات" fetchpriority="high"></picture></figure>
+          <span class="chip c1" aria-hidden="true"><span class="tile"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#offline"></use></svg></span>يعمل بدون إنترنت</span>
+          <span class="chip c2" aria-hidden="true"><span class="tile green"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#lock"></use></svg></span>مشفّر على هاتفك</span>
+          <span class="chip c3" aria-hidden="true"><span class="tile amber"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#swap"></use></svg></span>ريال · درهم · جنيه</span>
         </div>
       </div>
     </section>
-    <section aria-labelledby="features">
-      <h2 id="features">إدارة يومية لأموالك</h2>
-      <div class="features">
-          <article class="card"><h3>حسابات بعملات متعددة</h3><p>تابع النقد والحسابات والبطاقات، وحوّل بينها. راجع سعر الصرف قبل حفظ المعاملة.</p></article>
-          <article class="card"><h3>ميزانيات وأهداف</h3><p>سجّل دخلك ومصروفاتك، وتابع ميزانياتك وأهداف الادخار في مكان واحد.</p></article>
-          <article class="card"><h3>تذكيرات بالاستحقاق</h3><p>اضبط تذكيرات على هاتفك للمعاملات المتكررة والالتزامات والأقساط.</p></article>
+
+    <div class="container">
+      <ul class="highlights"><li class="highlight"><span class="tile"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#offline"></use></svg></span><div><strong>بدون إنترنت</strong><span>سجّل وراجع في أي مكان</span></div></li><li class="highlight"><span class="tile green"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#lock"></use></svg></span><div><strong>خصوصية كاملة</strong><span>لا حساب ولا خادم</span></div></li><li class="highlight"><span class="tile amber"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#globe"></use></svg></span><div><strong>عربي أولًا</strong><span>من اليمين لليسار بالكامل</span></div></li><li class="highlight"><span class="tile rose"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#sparkle"></use></svg></span><div><strong>تجربة 14 يومًا</strong><span>ثم شراء مرة واحدة</span></div></li></ul>
+    </div>
+
+    <section class="container" aria-labelledby="features">
+      <div class="section-head center">
+        <span class="kicker">جولة في التطبيق</span>
+        <h2 id="features">إدارة يومية لأموالك</h2>
+        <p>كل شاشة مصممة لتعرف أين ذهبت أموالك بنظرة واحدة، وبنفس الشكل الذي تراه على هاتفك.</p>
+      </div>
+      <div class="tour">
+        <article class="tour-row reveal">
+          <div class="tour-media "><figure class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/accounts-ar-dark.webp"><img src="assets/screens/accounts-ar-light.webp" width="600" height="1299" alt="شاشة الحسابات وإجمالي كل الحسابات بعملة واحدة" loading="lazy" decoding="async"></picture></figure></div>
+          <div class="tour-copy">
+            <span class="tile"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#bank"></use></svg></span>
+            <h3>حسابات بعملات متعددة</h3>
+            <p>تابع النقد والحسابات والبطاقات، وحوّل بينها. راجع سعر الصرف قبل حفظ المعاملة.</p>
+            <ul class="ticks"><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"></use></svg>الريال والدرهم والجنيه وعملات أخرى</li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"></use></svg>إجمالي تقريبي لكل حساباتك بعملتك</li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"></use></svg>تحويل بين الحسابات بسعر واضح</li></ul>
+          </div>
+        </article>
+        <article class="tour-row reveal">
+          <div class="tour-media green"><figure class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/activity-ar-dark.webp"><img src="assets/screens/activity-ar-light.webp" width="600" height="1299" alt="شاشة الحركة: معاملات مرتبة حسب اليوم مع إجمالي الدخل والمصروف" loading="lazy" decoding="async"></picture></figure></div>
+          <div class="tour-copy">
+            <span class="tile green"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#list"></use></svg></span>
+            <h3>كل حركة في مكانها</h3>
+            <p>سجّل دخلك ومصروفاتك في ثوانٍ، وابحث في أي معاملة حسب التاريخ أو الحساب أو الفئة.</p>
+            <ul class="ticks"><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"></use></svg>بحث وفلاتر سريعة</li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"></use></svg>فئات جاهزة بأسماء مألوفة</li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"></use></svg>إدخال بالصوت أو بلمسة واحدة في بريميوم</li></ul>
+          </div>
+        </article>
+        <article class="tour-row reveal">
+          <div class="tour-media amber"><figure class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/plans-ar-dark.webp"><img src="assets/screens/plans-ar-light.webp" width="600" height="1299" alt="شاشة الخطط: تقدم الميزانية وهدف الادخار والفواتير" loading="lazy" decoding="async"></picture></figure></div>
+          <div class="tour-copy">
+            <span class="tile amber"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#target"></use></svg></span>
+            <h3>ميزانيات وأهداف وتذكيرات</h3>
+            <p>تابع ميزانياتك وأهداف الادخار في مكان واحد، واضبط تذكيرات للمعاملات المتكررة والالتزامات والأقساط.</p>
+            <ul class="ticks"><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"></use></svg>ميزانية لكل فئة مع تنبيه قبل تجاوزها</li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"></use></svg>أهداف ادخار تعرض تقدمك</li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"></use></svg>تذكيرات بالاستحقاق على هاتفك</li></ul>
+          </div>
+        </article>
+        <article class="tour-row reveal">
+          <div class="tour-media rose"><figure class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/insights-ar-dark.webp"><img src="assets/screens/insights-ar-light.webp" width="600" height="1299" alt="شاشة التقارير: صافي الشهر والمصروف حسب الفئة" loading="lazy" decoding="async"></picture></figure></div>
+          <div class="tour-copy">
+            <span class="tile rose"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#chart"></use></svg></span>
+            <h3>تقارير تفهمها من أول نظرة</h3>
+            <p>اعرف صافي شهرك وأين يذهب مصروفك. وفي بريميوم، قارن بين الشهور وفلتر وصدّر تقاريرك.</p>
+            <ul class="ticks"><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"></use></svg>صافي الشهر والمصروف حسب الفئة</li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"></use></svg>مقارنة الشهور واتجاه 12 شهرًا في بريميوم</li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"></use></svg>تصدير CSV وPDF في بريميوم</li></ul>
+          </div>
+        </article>
       </div>
     </section>
-    <section class="comparison" aria-labelledby="plans">
-      <h2 id="plans">قارن بين الخطتين</h2>
-      <p>جرّب راصد المصروفات بريميوم مجانًا لمدة 14 يومًا. بعدها يمكنك شراء بريميوم مرة واحدة أو متابعة استخدام الخطة المجانية.</p>
-      <table aria-labelledby="plans">
-        <thead>
-          <tr><th scope="col">الميزة</th><th scope="col">مجاني</th><th scope="col">راصد المصروفات بريميوم</th></tr>
-        </thead>
-        <tbody>
-            <tr><th scope="row">الحسابات والميزانيات والأهداف والتذكيرات</th><td>متاح</td><td>متاح</td></tr>
-            <tr><th scope="row">النسخ الاحتياطي إلى ملف مشفّر</th><td>متاح</td><td>متاح</td></tr>
-            <tr><th scope="row">التقارير المتقدمة</th><td>—</td><td>متاح</td></tr>
-            <tr><th scope="row">التسجيل بلمسة واحدة والتقاط المعاملات تلقائيًا</th><td>—</td><td>متاح</td></tr>
-            <tr><th scope="row">مسح الإيصالات ضوئيًا</th><td>—</td><td>متاح</td></tr>
-        </tbody>
-      </table>
+
+    <section class="container" aria-labelledby="theme">
+      <div class="duo reveal">
+        <div class="duo-copy">
+          <h2 id="theme">فاتح أو داكن، كما تحب</h2>
+          <p>يتبع التطبيق مظهر هاتفك تلقائيًا، أو اختر المظهر الذي يريحك من الإعدادات.</p>
+          <div class="duo-toggle" aria-hidden="true"><span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#sun"></use></svg></span><span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#moon"></use></svg></span></div>
+        </div>
+        <figure class="phone day"><img src="assets/screens/home-ar-light.webp" width="600" height="1299" alt="الشاشة الرئيسية بالمظهر الفاتح" loading="lazy" decoding="async"></figure>
+        <figure class="phone night"><img src="assets/screens/home-ar-dark.webp" width="600" height="1299" alt="الشاشة الرئيسية بالمظهر الداكن" loading="lazy" decoding="async"></figure>
+      </div>
     </section>
-    <section id="privacy" class="privacy" aria-labelledby="privacy-heading">
-      <h2 id="privacy-heading">بياناتك تبقى على هاتفك</h2>
-      <p>راصد المصروفات يعمل بلا حساب، وبلا خادم لحفظ معاملاتك، وبلا إعلانات أو تتبّع. يمكنك نقل بياناتك إلى هاتف آخر باستخدام نسخة احتياطية مشفّرة.</p>
+
+    <section class="container" aria-labelledby="more">
+      <div class="section-head">
+        <span class="kicker">والمزيد</span>
+        <h2 id="more">كل ما تحتاجه، بلا تعقيد</h2>
+      </div>
+      <div class="bento">
+          <article class="cell feature wide reveal">
+            <span class="tile"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#phone"></use></svg></span>
+            <h3>التقاط المعاملات تلقائيًا<span class="badge"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#sparkle"></use></svg>بريميوم</span></h3>
+            <p>في بريميوم، يقرأ التطبيق رسائل البنك وإشعارات الدفع على هاتفك ويقترح المعاملة لتؤكدها، ولا يُرسل النص إلى أي جهة.</p>
+            <div class="tags"><span>رسائل البنك</span><span>Apple Pay</span><span>النص المشترك</span></div>
+          </article>
+          <article class="cell reveal">
+            <span class="tile rose"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#camera"></use></svg></span>
+            <h3>مسح الإيصالات<span class="badge"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#sparkle"></use></svg>بريميوم</span></h3>
+            <p>صوّر الإيصال ليُقرأ نصه على هاتفك وتصبح معاملة جاهزة.</p>
+            
+          </article>
+          <article class="cell reveal">
+            <span class="tile green"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#mic"></use></svg></span>
+            <h3>التسجيل بالصوت<span class="badge"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#sparkle"></use></svg>بريميوم</span></h3>
+            <p>قل المعاملة بالعربية أو الإنجليزية ويملأ التطبيق الباقي.</p>
+            
+          </article>
+          <article class="cell reveal">
+            <span class="tile amber"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#gem"></use></svg></span>
+            <h3>الذهب والفضة</h3>
+            <p>تابع ما تملكه من ذهب وفضة بجانب حساباتك الأخرى.</p>
+            
+          </article>
+          <article class="cell reveal">
+            <span class="tile"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#file"></use></svg></span>
+            <h3>نسخ احتياطي مشفّر</h3>
+            <p>انقل بياناتك إلى هاتف آخر بملف مشفّر بكلمة مرور تحددها.</p>
+            
+          </article>
+      </div>
     </section>
-    <section class="faq" aria-labelledby="faq">
-      <h2 id="faq">الأسئلة الشائعة</h2>
+
+    <section class="container" aria-labelledby="plans">
+      <div class="section-head center">
+        <span class="kicker">الأسعار</span>
+        <h2 id="plans">قارن بين الخطتين</h2>
+        <p>جرّب راصد المصروفات بريميوم مجانًا لمدة 14 يومًا. بعدها يمكنك شراء بريميوم مرة واحدة أو متابعة استخدام الخطة المجانية.</p>
+      </div>
+      <div class="plans-grid">
+        <article class="plan reveal">
+          <span class="plan-tag">مجاني</span>
+          <h3>مجاني</h3>
+          <p class="muted">كل ما تحتاجه لإدارة أموالك يوميًا.</p>
+          <ul><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"></use></svg>الحسابات والميزانيات والأهداف والتذكيرات</li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"></use></svg>النسخ الاحتياطي إلى ملف مشفّر</li><li class="off"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#minus"></use></svg>التقارير المتقدمة</li><li class="off"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#minus"></use></svg>التسجيل بلمسة واحدة والتقاط المعاملات تلقائيًا</li><li class="off"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#minus"></use></svg>مسح الإيصالات ضوئيًا</li></ul>
+        </article>
+        <article class="plan premium reveal">
+          <span class="plan-tag"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#sparkle"></use></svg>تجربة 14 يومًا</span>
+          <h3>راصد المصروفات بريميوم</h3>
+          <p class="muted">شراء مرة واحدة، بلا اشتراك شهري.</p>
+          <ul><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"></use></svg>الحسابات والميزانيات والأهداف والتذكيرات</li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"></use></svg>النسخ الاحتياطي إلى ملف مشفّر</li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"></use></svg>التقارير المتقدمة</li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"></use></svg>التسجيل بلمسة واحدة والتقاط المعاملات تلقائيًا</li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"></use></svg>مسح الإيصالات ضوئيًا</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="privacy" class="container privacy-wrap" aria-labelledby="privacy-heading">
+      <div class="privacy reveal">
+        <div class="shield"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#shield"></use></svg></div>
+        <div>
+          <h2 id="privacy-heading">بياناتك تبقى على هاتفك</h2>
+          <p>راصد المصروفات يعمل بلا حساب، وبلا خادم لحفظ معاملاتك، وبلا إعلانات أو تتبّع. يمكنك نقل بياناتك إلى هاتف آخر باستخدام نسخة احتياطية مشفّرة.</p>
+          <ul class="ticks"><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"></use></svg>قاعدة بيانات مشفّرة</li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"></use></svg>بلا تحليلات أو تتبّع</li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"></use></svg>بلا إعلانات</li></ul>
+          <p><a href="privacy/">اقرأ سياسة الخصوصية</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container faq" aria-labelledby="faq">
+      <div class="section-head center">
+        <span class="kicker">عندك سؤال؟</span>
+        <h2 id="faq">الأسئلة الشائعة</h2>
+      </div>
+      <div class="faq-list">
         <details><summary>هل راصد المصروفات مجاني؟</summary><p>نعم. تشمل الخطة المجانية المعاملات والحسابات والميزانيات والأهداف والتذكيرات والنسخ الاحتياطي إلى ملف.</p></details>
         <details><summary>هل أحتاج إلى الإنترنت؟</summary><p>يمكنك تسجيل المعاملات ومراجعة بياناتك بدون إنترنت. يلزم الاتصال لتحديث أسعار الصرف من مصادرها العامة أو لإجراء عمليات الشراء في المتجر.</p></details>
         <details><summary>ما العملات التي يدعمها التطبيق؟</summary><p>يدعم راصد المصروفات الريال السعودي والدرهم الإماراتي والجنيه المصري وعملات أخرى. يمكنك اختيار عملة كل حساب.</p></details>
@@ -205,10 +335,28 @@
         <details><summary>في أي دول وبأي لغات يعمل؟</summary><p>صُمم للسعودية والإمارات ومصر، ويعمل بالعربية والإنجليزية بدعم كامل للكتابة من اليمين إلى اليسار.</p></details>
         <details><summary>هل يقرأ راصد المصروفات الإيصالات؟</summary><p>نعم، في بريميوم. يُقرأ النص على هاتفك، وتُحذف الصورة بعد الحفظ ما لم تفعّل الاحتفاظ بها.</p></details>
         <details><summary>من ينشر راصد المصروفات وكيف أتواصل؟</summary><p>ينشره محمود عادل، مطوّر فرد. للتواصل افتح مسألة في صفحة المستودع العام على GitHub.</p></details>
+      </div>
+    </section>
+
+    <section class="container" aria-labelledby="get">
+      <div class="cta reveal">
+        <div>
+          <h2 id="get">ابدأ اليوم، مجانًا</h2>
+          <p>حمّل راصد المصروفات وجرّب كل ميزات بريميوم لمدة 14 يومًا.</p>
+          <div class="store-links">
+          <!-- owner: set real links -->
+          <a class="button primary" href="https://apps.apple.com/"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#download"></use></svg><span><small>حمّل من</small>App Store</span></a>
+          <!-- owner: set real links -->
+          <a class="button ghost" href="https://play.google.com/store/apps/"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#download"></use></svg><span><small>احصل عليه من</small>Google Play</span></a>
+        </div>
+        </div>
+        <img src="assets/icon.svg" width="140" height="140" alt="أيقونة راصد المصروفات">
+      </div>
     </section>
   </main>
   <footer>
     <nav class="container" aria-label="روابط الموقع">
+      <a class="brand" href="./"><img src="assets/icon.svg" width="28" height="28" alt="أيقونة راصد المصروفات" aria-hidden="true">راصد المصروفات</a>
       <a href="privacy/">الخصوصية</a>
       <a href="terms/">الشروط</a>
       <a href="https://github.com/MahmoudAdel1996/Expenses-Detector/issues">تواصل معنا</a>
