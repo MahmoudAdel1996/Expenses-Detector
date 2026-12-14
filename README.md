@@ -1,6 +1,6 @@
 # Expense Detector | راصد المصروفات
 
-Personal finance on your phone for Saudi Arabia, the UAE and Egypt. Offline, in Arabic and English, with no account, no ads and no tracking. Your data stays on your phone.
+Personal finance on your phone for Saudi Arabia, the UAE and Egypt. Offline, in Arabic and English, with no account, no ads and no tracking. Your records stay on your phone.
 
 This repository holds the public landing page: <https://mahmoudadel1996.github.io/Expenses-Detector/>
 
