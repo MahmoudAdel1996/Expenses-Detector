@@ -175,6 +175,7 @@ header {
   border-radius: 999px;
   font-weight: 750;
   text-decoration: none;
+  white-space: nowrap;
   transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
 }
 .button small { display: block; font-size: 0.72rem; font-weight: 600; opacity: 0.75; line-height: 1.1; }
