@@ -553,20 +553,20 @@ summary {
 }
 summary::-webkit-details-marker { display: none; }
 summary::after {
-  content: "+";
-  display: grid;
-  place-items: center;
+  /* Drawn, not typed: a "+" glyph sits off centre by the font's own metrics. */
+  content: "";
   flex: none;
   inline-size: 2rem;
   block-size: 2rem;
   border-radius: 0.7rem;
-  background: var(--color-surface-raised);
   color: var(--color-brand-text);
-  font-size: 1.3rem;
-  font-weight: 600;
-  transition: transform 0.25s;
+  background:
+    linear-gradient(currentColor 0 0) center / 14px 2px no-repeat,
+    linear-gradient(currentColor 0 0) center / 2px 14px no-repeat,
+    var(--color-surface-raised);
+  transition: background-size 0.25s;
 }
-details[open] summary::after { transform: rotate(45deg); }
+details[open] summary::after { background-size: 14px 2px, 2px 0, auto; }
 details p { padding: 0 1.25rem 1.2rem; color: var(--color-text-muted); }
 
 /* Closing call to action */
