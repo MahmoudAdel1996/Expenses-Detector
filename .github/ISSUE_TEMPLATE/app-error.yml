@@ -1,0 +1,39 @@
+name: App error / خطأ في التطبيق
+description: Report an error from the app's error log. / بلّغ عن خطأ من سجل الأخطاء في التطبيق.
+title: "Error: "
+labels: ["app-error"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This page is public. Don't add amounts, bank messages, card digits or other personal details.
+        هذه الصفحة علنية. لا تكتب مبالغ أو رسائل بنك أو أرقام بطاقات أو أي بيانات شخصية.
+  - type: input
+    id: app_version
+    attributes:
+      label: App version / إصدار التطبيق
+    validations:
+      required: true
+  - type: input
+    id: os_version
+    attributes:
+      label: Phone system / نظام الهاتف
+      description: Android or iOS and its version. / أندرويد أو iOS وإصداره.
+    validations:
+      required: true
+  - type: input
+    id: locale
+    attributes:
+      label: App language / لغة التطبيق
+  - type: textarea
+    id: error_details
+    attributes:
+      label: Error details / تفاصيل الخطأ
+      description: Filled in by the app. / يملؤها التطبيق.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: What were you doing? (optional) / ماذا كنت تفعل؟ (اختياري)
